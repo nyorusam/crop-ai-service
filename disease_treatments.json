@@ -1,0 +1,192 @@
+{
+  "healthy": {
+    "description": "Plant shows no signs of disease or pest damage. Leaves are green and healthy.",
+    "treatment": "Continue with current good farming practices. Monitor regularly for early detection of any issues.",
+    "prevention": "Maintain proper nutrition with balanced NPK fertilizers. Ensure adequate spacing for air circulation. Use quality certified seeds. Practice crop rotation and integrated pest management."
+  },
+  "tomato___bacterial_spot": {
+    "description": "Caused by Xanthomonas bacteria, creates dark spots with yellow halos on leaves, stems, and fruits. Common in humid conditions in Kenya's highland regions.",
+    "treatment": "Remove and destroy infected leaves immediately. Apply copper-based bactericides like copper oxychloride (locally available as Funguran). Spray during cool morning hours to avoid phytotoxicity.",
+    "prevention": "Use certified disease-free seeds from KALRO or reputable suppliers. Avoid overhead irrigation - use drip irrigation if possible. Ensure 60-90cm spacing between plants. Rotate with non-solanaceous crops like beans or maize."
+  },
+  "tomato___early_blight": {
+    "description": "Fungal disease caused by Alternaria solani, creating concentric ring spots on older leaves. Prevalent during Kenya's rainy seasons (March-May, October-December).",
+    "treatment": "Apply fungicides containing mancozeb (Dithane M-45) or chlorothalonil (Daconil). Remove infected lower leaves and mulch around plants with grass or plastic sheeting.",
+    "prevention": "Plant resistant varieties like Rambo F1 or Eden F1 available in Kenya. Ensure proper plant spacing (60cm apart). Practice crop rotation with cereals. Apply balanced fertilizer to strengthen plant immunity."
+  },
+  "tomato___late_blight": {
+    "description": "Caused by Phytophthora infestans, the most devastating tomato disease in Kenya. Creates dark, water-soaked lesions that rapidly spread in cool, wet conditions.",
+    "treatment": "Apply systemic fungicides like metalaxyl (Ridomil Gold) or dimethomorph (Acrobat). Remove and burn infected plants immediately. Avoid overhead watering completely.",
+    "prevention": "Plant blight-resistant varieties like Tylka F1 or Mountain Fresh Plus. Use raised beds for better drainage. Apply preventive fungicide sprays before rainy seasons. Ensure greenhouse ventilation if growing under cover."
+  },
+  "tomato___leaf_mold": {
+    "description": "Fungal disease caused by Passalora fulva, primarily affects greenhouse tomatoes. Creates yellow spots on upper leaf surface with olive-green mold underneath.",
+    "treatment": "Improve greenhouse ventilation immediately. Apply fungicides containing chlorothalonil or azoxystrobin. Remove infected leaves and destroy them.",
+    "prevention": "Maintain greenhouse humidity below 85%. Ensure adequate spacing between plants. Use resistant varieties like Makis F1. Install proper ventilation systems in greenhouses."
+  },
+  "tomato___septoria_leaf_spot": {
+    "description": "Caused by Septoria lycopersici, creates small circular spots with dark borders and gray centers. Common in Kenya's coastal and lake regions with high humidity.",
+    "treatment": "Apply copper-based fungicides or chlorothalonil. Remove and destroy infected lower leaves. Mulch around plants to prevent soil splash.",
+    "prevention": "Use crop rotation with non-solanaceous crops. Ensure good air circulation with proper spacing. Avoid working in wet fields. Use staking to keep fruits off the ground."
+  },
+  "tomato___spider_mites": {
+    "description": "Tiny arachnids (Tetranychus urticae) that cause stippling and webbing on leaves. Common in hot, dry conditions typical of Kenya's arid and semi-arid regions.",
+    "treatment": "Increase humidity around plants through frequent light watering. Apply miticides like abamectin (Dynamec) or insecticidal soap. Remove heavily infested leaves.",
+    "prevention": "Maintain adequate soil moisture. Plant companion crops like basil or marigold. Use reflective mulch to reduce heat stress. Encourage natural predators like ladybugs."
+  },
+  "tomato___target_spot": {
+    "description": "Caused by Corynespora cassiicola, creates target-like spots on leaves and fruits. Emerging problem in Kenya's greenhouse production systems.",
+    "treatment": "Apply fungicides containing azoxystrobin (Amistar) or propiconazole. Improve air circulation in greenhouses. Remove infected plant debris.",
+    "prevention": "Use certified clean seeds. Rotate crops with non-host plants. Maintain optimal greenhouse conditions (temperature 20-25°C, humidity <80%). Practice good sanitation."
+  },
+  "tomato___yellow_leaf_curl_virus": {
+    "description": "Viral disease transmitted by whiteflies (Bemisia tabaci), causing yellowing, curling, and stunting. Major problem in Kenya's warmer regions like coastal and northern areas.",
+    "treatment": "Remove infected plants immediately and destroy them. Control whitefly vectors with imidacloprid (Confidor) or thiamethoxam (Actara). Use yellow sticky traps.",
+    "prevention": "Plant virus-resistant varieties like Prostar F1 or Kilele F1. Use reflective silver mulch to repel whiteflies. Install insect-proof nets in greenhouses. Practice field sanitation."
+  },
+  "tomato___mosaic_virus": {
+    "description": "Viral disease causing mottled yellow-green patterns on leaves. Transmitted through contaminated tools, hands, or aphids. Reduces fruit quality and yield.",
+    "treatment": "Remove infected plants immediately. Disinfect all tools with 10% bleach solution between plants. Control aphid vectors with appropriate insecticides.",
+    "prevention": "Use virus-free certified seeds from KALRO. Wash hands thoroughly before handling plants. Control aphids with yellow sticky traps and beneficial insects. Avoid smoking near plants."
+  },
+  "potato___early_blight": {
+    "description": "Fungal disease by Alternaria solani affecting potato crops, especially in Kenya's highland areas like Molo, Kinangop. Creates concentric ring spots on leaves.",
+    "treatment": "Apply mancozeb (Dithane M-45) or chlorothalonil fungicides at 14-day intervals. Remove infected foliage and hill up plants properly.",
+    "prevention": "Use certified disease-free seed potatoes from KALRO or ADC. Rotate with cereals or legumes. Ensure proper nutrition with balanced NPK (17:17:17). Plant resistant varieties like Sherekea or Kenya Karibu."
+  },
+  "potato___late_blight": {
+    "description": "Devastating disease caused by Phytophthora infestans, can destroy entire crops within days. Major threat to potato production in Kenya's highlands during rainy seasons.",
+    "treatment": "Apply systemic fungicides like metalaxyl (Ridomil Gold) immediately. Remove infected plants and tubers. Improve field drainage and avoid overhead irrigation.",
+    "prevention": "Use resistant varieties like Purple Gold or Unica. Plant certified seed potatoes. Apply preventive fungicide sprays before rains. Ensure proper field drainage and crop rotation."
+  },
+  "corn___common_rust": {
+    "description": "Fungal disease caused by Puccinia sorghi, creating rust-colored pustules on corn leaves. Common in Kenya's maize-growing regions during warm, humid conditions.",
+    "treatment": "Apply fungicides containing azoxystrobin (Amistar) or propiconazole (Tilt). Plant resistant maize varieties available from seed companies.",
+    "prevention": "Use rust-resistant hybrids like DK8031 or H6213 from Kenya Seed Company. Practice crop rotation with legumes. Apply balanced fertilizer to strengthen plant resistance."
+  },
+  "corn___northern_leaf_blight": {
+    "description": "Caused by Exserohilum turcicum, creating elongated gray-green lesions on leaves. Major maize disease in Kenya's high-altitude areas with cool, humid conditions.",
+    "treatment": "Apply fungicides containing strobilurin or triazole compounds. Remove infected crop debris after harvest. Ensure good field sanitation.",
+    "prevention": "Plant resistant varieties like KH500-20A or DH04. Practice minimum tillage to preserve beneficial microorganisms. Rotate with non-cereal crops like beans or groundnuts."
+  },
+  "corn___gray_leaf_spot": {
+    "description": "Fungal disease caused by Cercospora zeae-maydis, creating rectangular gray lesions between leaf veins. Serious disease in Kenya's maize belt during humid conditions.",
+    "treatment": "Apply azoxystrobin-based fungicides. Improve air circulation through proper plant spacing. Remove and destroy crop residue after harvest.",
+    "prevention": "Use resistant hybrids from certified seed suppliers. Practice conservation agriculture with crop rotation. Avoid continuous maize cultivation in the same field."
+  },
+  "apple___black_rot": {
+    "description": "Fungal disease caused by Botryosphaeria obtusa, affecting apples in Kenya's highland regions like Mt. Kenya and Aberdares. Creates black, sunken lesions on fruits.",
+    "treatment": "Apply fungicides containing captan or thiophanate-methyl. Remove infected fruits and branches immediately. Prune to improve air circulation.",
+    "prevention": "Plant disease-resistant varieties suitable for Kenya's climate. Ensure proper orchard sanitation. Apply balanced fertilizer and maintain tree vigor. Harvest fruits at proper maturity."
+  },
+  "apple___cedar_apple_rust": {
+    "description": "Fungal disease requiring both apple and juniper hosts, less common in Kenya but can occur in highland orchards. Creates orange spots on leaves and fruits.",
+    "treatment": "Apply fungicides in early spring before symptoms appear. Remove nearby juniper trees if possible. Prune infected apple branches.",
+    "prevention": "Plant rust-resistant apple varieties. Avoid planting junipers near apple orchards. Ensure good orchard sanitation and proper spacing between trees."
+  },
+  "apple___scab": {
+    "description": "Fungal disease caused by Venturia inaequalis, common in Kenya's apple-growing regions during wet seasons. Creates dark, scabby lesions on leaves and fruits.",
+    "treatment": "Apply fungicides containing captan or myclobutanil (Systhane). Rake and destroy fallen leaves. Prune to improve air circulation.",
+    "prevention": "Plant scab-resistant varieties like Anna or Golden Dorsett suitable for Kenya's climate. Ensure proper orchard spacing. Practice good sanitation and remove fallen leaves."
+  },
+  "grape___black_rot": {
+    "description": "Fungal disease affecting grapes in Kenya's wine-growing regions, caused by Guignardia bidwellii. Creates brown spots on leaves and mummified fruits.",
+    "treatment": "Apply fungicides containing mancozeb or captan. Remove infected grape clusters and canes. Prune for better air circulation.",
+    "prevention": "Plant in well-drained soils with good air circulation. Use resistant grape varieties. Practice proper vineyard sanitation and pruning techniques."
+  },
+  "grape___esca": {
+    "description": "Complex fungal disease affecting grape vines, causing leaf yellowing and wood decay. Can be problematic in established vineyards in Kenya.",
+    "treatment": "Remove infected wood during dormant season. Apply protective fungicides. Improve vineyard ventilation through proper canopy management.",
+    "prevention": "Use proper pruning techniques to avoid wounds. Apply wound protectants after pruning. Maintain vine vigor through proper nutrition and irrigation."
+  },
+  "cherry___powdery_mildew": {
+    "description": "Fungal disease caused by Podosphaera species, affecting cherry trees in Kenya's highland areas. Creates white powdery growth on leaves and shoots.",
+    "treatment": "Apply sulfur-based fungicides or systemic fungicides like myclobutanil. Improve air circulation through pruning. Remove infected shoots.",
+    "prevention": "Plant mildew-resistant cherry varieties. Ensure proper tree spacing and pruning for air circulation. Avoid overhead irrigation during flowering."
+  },
+  "peach___bacterial_spot": {
+    "description": "Bacterial disease caused by Xanthomonas species, affecting peach trees in Kenya. Creates dark spots on leaves, twigs, and fruits.",
+    "treatment": "Apply copper bactericides like copper oxychloride. Remove infected fruits and leaves. Improve orchard drainage and air circulation.",
+    "prevention": "Use disease-free planting material. Avoid overhead irrigation. Practice proper sanitation and remove infected plant debris."
+  },
+  "pepper___bacterial_spot": {
+    "description": "Bacterial disease affecting peppers (pilipili) grown in Kenya, causing dark spots with yellow halos on leaves and fruits. Severe in humid conditions.",
+    "treatment": "Apply copper-based bactericides. Remove infected plants immediately. Improve air circulation and avoid overhead watering.",
+    "prevention": "Use certified disease-free seeds. Practice crop rotation with non-solanaceous crops. Ensure proper field drainage and plant spacing."
+  },
+  "strawberry___leaf_scorch": {
+    "description": "Fungal disease affecting strawberries grown in Kenya's highland areas, causing purple-bordered spots that eventually become brown. Reduces fruit yield.",
+    "treatment": "Apply fungicides containing captan. Remove infected leaves and runners. Improve air circulation around plants.",
+    "prevention": "Plant resistant strawberry varieties. Ensure good drainage and avoid overhead irrigation. Practice crop rotation and maintain field sanitation."
+  },
+  "wheat___brown_rust": {
+    "description": "Fungal disease caused by Puccinia triticina, creating orange-brown pustules on wheat leaves. Common in Kenya's wheat-growing areas during warm, humid conditions.",
+    "treatment": "Apply fungicides containing propiconazole (Tilt) or tebuconazole. Use rust-resistant wheat varieties. Monitor fields regularly for early detection.",
+    "prevention": "Plant resistant wheat varieties like Robin or Kwale from KALRO. Practice crop rotation with non-cereal crops. Apply balanced fertilizer to maintain plant health."
+  },
+  "wheat___yellow_rust": {
+    "description": "Serious fungal disease caused by Puccinia striiformis, creating yellow stripes on wheat leaves. Can cause severe yield losses in Kenya's wheat areas.",
+    "treatment": "Apply systemic fungicides immediately upon detection. Remove infected plants. Use certified disease-free seeds for next planting.",
+    "prevention": "Plant yellow rust-resistant varieties like Kenya Pungence or Eagle 10. Monitor weather conditions and apply preventive treatments. Practice field sanitation."
+  },
+  "rice___bacterial_leaf_blight": {
+    "description": "Bacterial disease caused by Xanthomonas oryzae, affecting rice grown in Kenya's irrigation schemes like Mwea. Creates water-soaked lesions on leaves.",
+    "treatment": "Apply copper bactericides like copper hydroxide. Use resistant rice varieties. Manage water levels properly in paddy fields.",
+    "prevention": "Use certified disease-free seeds from KALRO-Mwea. Plant resistant varieties like Basmati 370 or IR64. Practice proper water management and field sanitation."
+  },
+  "rice___brown_spot": {
+    "description": "Fungal disease caused by Bipolaris oryzae, creating brown spots on rice leaves and grains. Common in nutrient-deficient soils in Kenya's rice areas.",
+    "treatment": "Apply fungicides containing tricyclazole (Beam). Improve field drainage. Use balanced fertilizers especially potassium and silicon.",
+    "prevention": "Maintain proper soil fertility with balanced NPK fertilizers. Ensure good field drainage. Plant in well-prepared fields with adequate spacing."
+  },
+  "soybean___bacterial_blight": {
+    "description": "Bacterial disease affecting soybeans grown in Kenya, causing dark spots on leaves and pods. Can reduce both yield and seed quality significantly.",
+    "treatment": "Apply copper bactericides. Use disease-free certified seeds. Improve field drainage and avoid overhead irrigation during flowering.",
+    "prevention": "Plant resistant soybean varieties from Kenya Seed Company. Practice crop rotation with cereals. Ensure proper field preparation and drainage."
+  },
+  "cotton___bacterial_blight": {
+    "description": "Bacterial disease affecting cotton grown in Kenya's cotton-producing areas like Homa Bay and Busia. Creates dark, angular spots on leaves and bolls.",
+    "treatment": "Apply copper-based bactericides like copper oxychloride. Remove infected plants. Use resistant cotton varieties available from cotton cooperatives.",
+    "prevention": "Use certified disease-free cotton seeds. Practice crop rotation with food crops. Maintain proper field hygiene and avoid working in wet fields."
+  },
+  "sugarcane___mosaic": {
+    "description": "Viral disease transmitted by aphids, creating mosaic patterns on sugarcane leaves. Can significantly reduce sugar content and cane yield in Kenya's sugar belt.",
+    "treatment": "Remove infected plants and destroy them. Control aphid vectors with appropriate insecticides. Use virus-free planting material from sugar companies.",
+    "prevention": "Plant virus-resistant sugarcane varieties from Kenya Sugar Research Foundation. Control aphids with integrated pest management. Use certified virus-free seed cane."
+  },
+  "bean___angular_leaf_spot": {
+    "description": "Bacterial disease affecting beans (maharagwe) throughout Kenya, creating angular spots bounded by leaf veins. Can cause severe yield losses in humid conditions.",
+    "treatment": "Apply copper fungicides like copper oxychloride. Remove infected plant debris. Improve air circulation through proper spacing.",
+    "prevention": "Use certified disease-free bean seeds from KALRO or reputable suppliers. Practice crop rotation with cereals. Plant resistant varieties like Kat B1 or Mwitemania."
+  },
+  "bean___rust": {
+    "description": "Fungal disease creating rust-colored pustules on bean leaves, common during Kenya's rainy seasons. Can cause complete defoliation if not controlled.",
+    "treatment": "Apply fungicides containing propiconazole or tebuconazole. Remove infected leaves. Plant resistant bean varieties available locally.",
+    "prevention": "Use rust-resistant varieties like Rose Coco or Canadian Wonder. Ensure proper plant spacing for air circulation. Practice crop rotation with non-leguminous crops."
+  },
+  "cabbage___black_rot": {
+    "description": "Bacterial disease caused by Xanthomonas campestris, creating V-shaped yellow lesions on cabbage leaves. Major problem in Kenya's vegetable-growing areas.",
+    "treatment": "Apply copper bactericides. Remove infected plants immediately. Improve field sanitation and avoid overhead irrigation.",
+    "prevention": "Use certified disease-free seeds. Practice crop rotation with non-cruciferous crops. Ensure good field drainage and proper spacing between plants."
+  },
+  "onion___purple_blotch": {
+    "description": "Fungal disease affecting onions grown in Kenya, creating purple spots on leaves and bulbs. Can cause significant storage losses if not controlled.",
+    "treatment": "Apply fungicides containing mancozeb or chlorothalonil. Improve air circulation in storage. Remove infected bulbs before storage.",
+    "prevention": "Plant resistant onion varieties. Ensure proper field drainage and curing before storage. Practice crop rotation with non-allium crops."
+  },
+  "cucumber___downy_mildew": {
+    "description": "Fungal disease creating yellow spots on cucumber leaves with gray mold underneath. Common in Kenya's greenhouse production and humid coastal areas.",
+    "treatment": "Apply fungicides containing metalaxyl (Ridomil). Improve greenhouse ventilation. Reduce humidity through proper irrigation management.",
+    "prevention": "Use resistant cucumber varieties. Maintain greenhouse humidity below 80%. Practice proper spacing and ventilation in protected cultivation."
+  },
+  "cucumber___powdery_mildew": {
+    "description": "Fungal disease creating white powdery growth on cucumber leaves. Common in dry conditions with high humidity, typical in Kenya's greenhouse production.",
+    "treatment": "Apply sulfur-based fungicides or systemic fungicides like myclobutanil. Improve air circulation. Remove infected leaves immediately.",
+    "prevention": "Plant mildew-resistant cucumber varieties. Ensure proper greenhouse ventilation. Avoid overhead irrigation and maintain proper spacing."
+  },
+  "carrot___leaf_blight": {
+    "description": "Fungal disease affecting carrots grown in Kenya's highland areas, creating brown spots on foliage. Can reduce root quality and storage life.",
+    "treatment": "Apply fungicides containing chlorothalonil. Remove infected foliage before harvest. Improve field drainage and air circulation.",
+    "prevention": "Use certified disease-free seeds. Practice crop rotation with non-umbelliferous crops. Ensure proper field preparation and drainage."
+  }
+}

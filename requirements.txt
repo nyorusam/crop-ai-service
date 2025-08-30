@@ -1,0 +1,16 @@
+ # Modal CLI and deployment
+modal>=0.63.0
+
+# Modal will handle these dependencies in the container:
+# torch
+# torchvision
+# transformers>=4.35.0
+# sentencepiece
+# protobuf
+# pillow
+# fastapi
+# python-multipart
+# numpy
+# accelerate
+# safetensors
+# requests

@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  crop-ai-service:
+    build: 
+      context: .
+      dockerfile: dockerfile
+    container_name: crop-ai-service
+    ports:
+      - "8000:8000"
+    environment:
+      - PYTHONPATH=/app
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./disease_treatments.json:/app/disease_treatments.json:ro
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+    deploy:
+      resources:
+        limits:
+          memory: 4G
+        reservations:
+          memory: 2G
